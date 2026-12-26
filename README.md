@@ -4,4 +4,4 @@ Membres :
 
 Journal de bord :
 
-- 26/12/26 : Emile vient de créer le GitHub sur le site web formation  
+- 26/12/26 : Emile vient de créer le GitHub sur le site web formation  informatique
