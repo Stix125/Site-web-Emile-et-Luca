@@ -1,2 +1,7 @@
-# Site-web-Emile-et-Luca
-Github sur le site web formation informatique de Emile et Luca
+Membres : 
+- Luca Rouillard
+- Emile Dreux-Pougnand 
+
+Journal de bord :
+
+- 26/12/26 : Emile vient de créer le GitHub sur le site web formation  
